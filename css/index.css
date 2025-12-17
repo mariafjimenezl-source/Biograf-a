@@ -1,0 +1,11 @@
+*{
+    box-sizing: border-box;
+    background-color: rgb(247, 223, 227);
+}
+h1{
+    color: rgb(133, 39, 104);
+    background-color: antiquewhite;
+}
+img{
+    height: 300px;
+}
